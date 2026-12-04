@@ -50,10 +50,10 @@ describe('Intro section', function () {
     assert.strictEqual(introSection.find('.intro__logo').length, 1, 'Expected a single hero image');
 
     const subtitle = introSection.find('.intro__subtitle').text().trim();
-    assert.strictEqual(subtitle, "Let's plot web together");
+    assert.strictEqual(subtitle, 'Engineering manager and developer building resilient digital products.');
 
     const buttonText = introSection.find('.intro__button').text().trim();
-    assert.strictEqual(buttonText, "don't be shy, scroll");
+    assert.strictEqual(buttonText, 'Scroll to explore');
   });
 });
 

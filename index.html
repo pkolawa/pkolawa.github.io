@@ -29,6 +29,10 @@
 	<meta property="og:image:alt" content="You can not loose your chance to see how my projects are plotted." />
 
 	<link rel="icon" type="img/ico" href="./favicon.ico">
+	<link rel="preload" as="image" href="./assets/img/pk_color.webp" type="image/webp">
+	<link rel="preload" as="image" href="./assets/img/pkolawaWaves-top.webp" type="image/webp">
+	<link rel="preload" as="image" href="./assets/img/pkolawaWaves-mid.webp" type="image/webp">
+	<link rel="preload" as="image" href="./assets/img/pkolawaWaves-bot.webp" type="image/webp">
 	<link href="./assets/css/main.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
@@ -46,23 +50,23 @@
 				<source src="./assets/vid/background.mp4" type="video/mp4">
 			</video> -->
 			<div class="section__contentWrapper">
-				<img src="./assets/img/pk_color.webp" class="intro__logo" alt="Piotr Kolawa - logo" />
-				<p class="intro__subtitle">Let's plot web together</p>
-				<button class="intro__button">don't be shy, scroll</button>
+				<img src="./assets/img/pk_color.webp" class="intro__logo" alt="Piotr Kolawa logo" />
+				<p class="intro__subtitle">Engineering manager and developer<br/> building resilient digital products.</p>
+				<button class="intro__button" type="button">Scroll to explore</button>
 			</div>
-			<div class="waveWrapper waveAnimation">
-				<div class="waveWrapperInner bgTop">
-					<div class="wave waveTop" style="background-image: url('./assets/img/wave-top.webp')"></div>
+			<div class="pkolawaWavesWrapper pkolawaWavesAnimation">
+				<div class="pkolawaWavesWrapperInner bgTop">
+					<div class="pkolawaWaves pkolawaWavesTop" style="background-image: url('./assets/img/pkolawaWaves-top.webp')"></div>
 				</div>
-				<div class="waveWrapperInner bgMiddle">
-					<div class="wave waveMiddle" style="background-image: url('./assets/img/wave-mid.webp')"></div>
+				<div class="pkolawaWavesWrapperInner bgMiddle">
+					<div class="pkolawaWaves pkolawaWavesMiddle" style="background-image: url('./assets/img/pkolawaWaves-mid.webp')"></div>
 				</div>
-				<div class="waveWrapperInner bgBottom">
-					<div class="wave waveBottom" style="background-image: url('./assets/img/wave-bot.webp')"></div>
+				<div class="pkolawaWavesWrapperInner bgBottom">
+					<div class="pkolawaWaves pkolawaWavesBottom" style="background-image: url('./assets/img/pkolawaWaves-bot.webp')"></div>
 				</div>
 			</div>
 		</section>
-		<section class="section--fields">
+		<section id="fields-of-activity" class="section--fields">
 			<p class="section__title">Fields of activity</p>
 			<div class="section__contentWrapper flex--wrapper">
 				<div class="field__overview-container flex--item">
@@ -137,7 +141,7 @@
 				</div>
 			</div>
 		</section>
-		<section class="section--lists">
+		<section id="repositories" class="section--lists">
 			<p class="section__title">Forked &#38; created repos </p>
 			<div class="section__contentWrapper">
 				<div class="fieldDetails__wrapper">
@@ -188,8 +192,54 @@
 			</div>
 		</section>
 	</main>
-	<footer>
-		<p>Copyrights 2026 - <a href="https://pkolawa.pl">Piotr Kolawa</a></p>
+	<footer class="site-footer">
+		<div class="site-footer__body">
+			<div class="site-footer__brand">
+				<p class="site-footer__name">Piotr Kolawa</p>
+				<p class="site-footer__tagline">Engineering manager and developer building resilient digital products.</p>
+				<a href="#" class="site-footer__back-to-top" aria-label="Back to top">↑ Back to top</a>
+			</div>
+			<nav class="site-footer__nav" aria-label="Page sections">
+				<p class="site-footer__nav-title">Explore</p>
+				<ul class="site-footer__nav-list">
+					<li><a href="#fields-of-activity">Fields of activity</a></li>
+					<li><a href="#my-projects">My projects</a></li>
+					<li><a href="#repositories">Forked &amp; created repos</a></li>
+				</ul>
+			</nav>
+			<div class="site-footer__social">
+				<p class="site-footer__nav-title">Find me on</p>
+				<ul class="site-footer__nav-list">
+					<li><a href="https://pkolawa.medium.com" target="_blank" rel="noopener noreferrer">Medium</a></li>
+					<li><a href="https://linkedin.com/in/pkolawa" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+					<li><a href="https://github.com/pkolawa" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+					<li><a href="https://stackoverflow.com/users/6103808/pkolawa" target="_blank" rel="noopener noreferrer">Stack Overflow</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="site-footer__bottom">
+			<p id="footerCopyrightsParagraph">© 2026 <a href="https://pkolawa.pl">Piotr Kolawa</a>. All rights reserved.</p>
+		</div>
 	</footer>
+	<script>
+		(function() {
+			document.querySelector('.intro__button').addEventListener('click', function() {
+				document.querySelector('.section--fields').scrollIntoView({ behavior: 'smooth' });
+			});
+
+			document.querySelectorAll('.site-footer a[href^="#"]').forEach(function(link) {
+				link.addEventListener('click', function(e) {
+					e.preventDefault();
+					var target = this.getAttribute('href');
+					if (target === '#') {
+						window.scrollTo({ top: 0, behavior: 'smooth' });
+					} else {
+						var section = document.querySelector(target);
+						if (section) section.scrollIntoView({ behavior: 'smooth' });
+					}
+				});
+			});
+		})();
+	</script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 
 ## Project
 
-Single-page personal portfolio for Piotr Kolawa, served as a static site from GitHub Pages. No backend, no build framework, no client-side JS.
+Single-page personal portfolio for Piotr Kolawa, served as a static site from GitHub Pages. No backend, no build framework; the only client-side JS is a small inline script in `index.html` (hero and footer scrolling).
 
 ## Stack
 
@@ -31,7 +31,8 @@ Two separately maintained copies of the same site — decide deliberately which 
 | Deploys to | pkolawa.github.io | pkolawa.pl |
 | Analytics | GTM | GA4 gtag |
 | SEO head (canonical, robots meta, Twitter Card, JSON-LD Person/WebSite/ProfilePage) | none | yes |
-| `sitemap.xml`, `robots.txt`, `403.html`, `404.html` | none | yes |
+| `sitemap.xml`, `robots.txt`, `403.html` | none | yes |
+| `404.html` | yes (GTM) | yes (GA4) |
 | `scripts/update-sitemap.js` + `posttest` hook | none | yes |
 | Sections | intro, fields, my-projects, lists | adds how-i-help, expertise, connect |
 | `npm test` | 1 failing (see Gotchas) | 24 passing |
@@ -72,7 +73,8 @@ tests/test.js       Mocha assertions against index.html structure
 - **`npm test` has side effects on `pkolawa_pl`.** After passing tests, `posttest` rewrites `index.html` and `sitemap.xml`. Expect a dirty tree after every test run there; don't commit the date bump unless content actually changed.
 - **`npm test` fails on `master`.** `highlights exactly three fields` (`tests/test.js:63`) counts `.section--fields .field__overview-container`, but "My projects" (`index.html:93`) reuses `section--fields`, so it finds 10, not 3. `pkolawa_pl` avoids this — compare its markup/tests before fixing. Don't change the test without asking the user first.
 - **`gruntfile.js` is dead code.** It loads `grunt-contrib-uglify`, `grunt-contrib-watch` and `grunt-sass`, none of which are in `package.json` or installed. Ignore it; use the npm scripts.
-- **`assets/js/main.js` is empty.** The site ships zero JavaScript of its own. Adding a script means also adding the `<script>` tag to `index.html`.
+- **`assets/js/main.js` is empty.** The only JavaScript is the inline `<script>` at the end of `index.html` (hero "Scroll to explore" button, footer anchor links) and of `404.html` (back to top). Adding a script file means also adding the `<script>` tag to `index.html`.
+- **Hero and footer mirror `pkolawa_pl`.** Their markup, `_pkolawaWaves.scss` and the `.site-footer` styles are kept identical on both branches; only the footer "Explore" links differ (master has other sections). Change them on both branches together.
 - **Tests couple to CSS classes.** `tests/test.js` counts elements by class, so reusing an existing section class for new markup breaks assertions. Nothing runs these tests automatically — run `npm test` before committing.
 
 @TODO.md

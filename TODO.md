@@ -26,9 +26,9 @@
 
 ## Drobne usprawnienia
 
-- [ ] Podpiąć handler scrollujący do `.intro__button` ([index.html:51](index.html#L51)) — przycisk zapowiada „don't be shy, scroll", ale nic nie robi
+- [x] Podpiąć handler scrollujący do `.intro__button` — hero przeniesiony z `pkolawa_pl` razem ze skryptem przewijania (2026-12-04)
 - [ ] Rozbić [assets/scss/main.scss](assets/scss/main.scss) (523 linie) na partiale tematyczne i usunąć zakomentowany kod
 - [ ] Zamienić `<p class="section__title">` na `<h2>` w [index.html](index.html) — czytniki ekranu nie budują struktury dokumentu z akapitów
 - [ ] Dodać `loading="lazy"` do miniatur w sekcji „Forked & created repos" ([index.html:146-181](index.html#L146-L181))
 - [ ] Usunąć 19 nieużywanych plików PNG z `assets/img/` albo wdrożyć `<picture>` z fallbackiem — HTML odwołuje się wyłącznie do `.webp`
-- [ ] Dodać `404.html` — GitHub Pages obsługuje go natywnie
+- [x] Dodać `404.html` — GitHub Pages obsługuje go natywnie (2026-12-04, wersja z `pkolawa_pl` dostosowana do GTM)
