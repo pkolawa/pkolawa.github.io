@@ -186,7 +186,7 @@ describe('Connect with me section', function () {
 
 describe('Repositories section', function () {
   const repoSection = $('.section--lists');
-  const repoItems = repoSection.find('.fieldDetails__list-element');
+  const repoItems = repoSection.find('.field__overview-container');
 
   it('announces the repositories section title', function () {
     const title = repoSection.find('.section__title').text().trim();
@@ -199,8 +199,8 @@ describe('Repositories section', function () {
 
   it('provides a name, description, and thumbnail for each entry', function () {
     repoItems.each(function (_, item) {
-      const name = $(item).find('.fieldDetails__repo-name').text().trim();
-      const description = $(item).find('.fieldDetails__repo-desc').text().trim();
+      const name = $(item).find('.field__overview-name').text().trim();
+      const description = $(item).find('.field__overview-description').text().trim();
       const thumb = $(item).find('.fieldDetails__repo-thumbnail').attr('src');
 
       assert.ok(name.length > 0, 'Repository card should have a name');
