@@ -1,14 +1,28 @@
 {
   "files": {
-    "main.css": "/watcha/static/css/main.295924ec.css",
-    "main.js": "/watcha/static/js/main.038bfe53.js",
-    "index.html": "/watcha/index.html",
-    "static/media/logo2.svg": "/watcha/static/media/logo2.f1256b8a95e04d6075e3ce9c4df622a0.svg",
-    "main.295924ec.css.map": "/watcha/static/css/main.295924ec.css.map",
-    "main.038bfe53.js.map": "/watcha/static/js/main.038bfe53.js.map"
+    "main.css": "/static/css/main.0d0570b0.css",
+    "main.js": "/static/js/main.923bba3c.js",
+    "static/css/674.579283bb.chunk.css": "/static/css/674.579283bb.chunk.css",
+    "static/js/674.c6ca7e96.chunk.js": "/static/js/674.c6ca7e96.chunk.js",
+    "static/css/106.0be82783.chunk.css": "/static/css/106.0be82783.chunk.css",
+    "static/js/106.655f81d8.chunk.js": "/static/js/106.655f81d8.chunk.js",
+    "static/css/243.0be82783.chunk.css": "/static/css/243.0be82783.chunk.css",
+    "static/js/243.31e0be60.chunk.js": "/static/js/243.31e0be60.chunk.js",
+    "index.html": "/index.html",
+    "static/media/watcha-mark-green.svg": "/static/media/watcha-mark-green.84d77a0daf427c65baa36867030d4f7b.svg",
+    "static/media/watcha-mark-pink.svg": "/static/media/watcha-mark-pink.f1256b8a95e04d6075e3ce9c4df622a0.svg",
+    "static/media/watcha-mark-current.svg": "/static/media/watcha-mark-current.605a8f56c638f7f6efc72f3fabc30586.svg",
+    "main.0d0570b0.css.map": "/static/css/main.0d0570b0.css.map",
+    "main.923bba3c.js.map": "/static/js/main.923bba3c.js.map",
+    "674.579283bb.chunk.css.map": "/static/css/674.579283bb.chunk.css.map",
+    "674.c6ca7e96.chunk.js.map": "/static/js/674.c6ca7e96.chunk.js.map",
+    "106.0be82783.chunk.css.map": "/static/css/106.0be82783.chunk.css.map",
+    "106.655f81d8.chunk.js.map": "/static/js/106.655f81d8.chunk.js.map",
+    "243.0be82783.chunk.css.map": "/static/css/243.0be82783.chunk.css.map",
+    "243.31e0be60.chunk.js.map": "/static/js/243.31e0be60.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.295924ec.css",
-    "static/js/main.038bfe53.js"
+    "static/css/main.0d0570b0.css",
+    "static/js/main.923bba3c.js"
   ]
 }
