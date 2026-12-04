@@ -1,26 +1,38 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-	<!-- Google tag (gtag.js) -->
-	<script async src="https://www.googletagmanager.com/gtag/js?id=G-TMX7CPDN92"></script>
+	<!-- Google Consent Mode v2 — must run before GA script loads -->
 	<script>
 	window.dataLayer = window.dataLayer || [];
 	function gtag(){dataLayer.push(arguments);}
+	gtag('consent', 'default', {
+		'analytics_storage':  'denied',
+		'ad_storage':         'denied',
+		'ad_user_data':       'denied',
+		'ad_personalization': 'denied',
+		'wait_for_update':    500
+	});
+	if (localStorage.getItem('cookie_consent') === 'granted') {
+		gtag('consent', 'update', { 'analytics_storage': 'granted' });
+	}
+	</script>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-TMX7CPDN92"></script>
+	<script>
 	gtag('js', new Date());
-
 	gtag('config', 'G-TMX7CPDN92');
 	</script>
 	<!-- META TAGS!!! -->
-	<title>Piotr Kolawa - let's plot web together</title>
 	<meta charset="UTF-8">
-	<meta name="description" content="Piotr Kolawa an experienced software engineer and engineering manager specializing in Python, JavaScript, and cloud solutions. Explore his portfolio, technical expertise, and insights on his personal website.">
-	<meta name="keywords" content="Piotr Kolawa, software engineer, engineering manager, Python, JavaScript, cloud solutions, web development, programming, technology">
+	<title>Page not found (404) | Piotr Kolawa</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="The page you are looking for does not exist on pkolawa.pl. Go back to the main page to explore Piotr Kolawa's portfolio.">
 	<meta name="author" content="Piotr Kolawa">
 	<meta name="robots" content="noindex, nofollow">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-	<meta property="og:site_name" content="Piotr Kolawa - GitHub profile page">
-	<meta property="og:description" content="Come and see how I plot morend web. You can't loose this.">
+	<meta property="og:site_name" content="Piotr Kolawa">
+	<meta property="og:title" content="Page not found (404) | Piotr Kolawa">
+	<meta property="og:description" content="The page you are looking for does not exist on pkolawa.pl.">
 	<meta property="og:image" content="https://pkolawa.pl/assets/img/og-image.jpg">
 	<meta property="og:url" content="https://pkolawa.pl">
 	<meta property="og:locale" content="en_GB">
@@ -30,27 +42,115 @@
 	<meta property="og:image:type" content="image/jpeg" />
 	<meta property="og:image:width" content="1200" />
 	<meta property="og:image:height" content="630" />
-	<meta property="og:image:alt" content="You can not loose your chance to see how my projects are plotted." />
+	<meta property="og:image:alt" content="Abstract waves surrounding Piotr Kolawa's personal brand logo." />
 
-	<link rel="icon" type="img/ico" href="./favicon.ico">
-	<link href="./assets/css/main.css" rel="stylesheet subresource" type="text/css"/>
-	
+	<!-- Root-relative asset paths: error pages are served under arbitrary URLs -->
+	<link rel="icon" type="image/x-icon" href="/favicon.ico">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;900&display=swap" rel="stylesheet">
+	<link rel="preload" as="image" href="/assets/img/pk_color.webp" type="image/webp">
+	<link rel="preload" as="image" href="/assets/img/pkolawaWaves-top.webp" type="image/webp">
+	<link rel="preload" as="image" href="/assets/img/pkolawaWaves-mid.webp" type="image/webp">
+	<link rel="preload" as="image" href="/assets/img/pkolawaWaves-bot.webp" type="image/webp">
+	<link href="/assets/css/main.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 	<header>
 		<h1>Piotr Kolawa</h1>
+		<h2>Page not found (404)</h2>
 	</header>
 	<main>
 		<section class="section--intro">
 			<div class="section__contentWrapper">
-				<img src="./assets/img/pk_color.webp" class="intro__logo" alt="Piotr Kolawa - logo" />
-				<p class="intro__subtitle">Sorry, not today... this is a <u><strong>404</strong></u> page</p>
-                <p class="field__overview-description"><a href="/">go to main page</a></p>
+				<img src="/assets/img/pk_color.webp" class="intro__logo" alt="Piotr Kolawa logo" />
+				<p class="intro__subtitle">Sorry, not today... this is a <strong>404</strong> page.<br/> The page you are looking for doesn't exist.</p>
+				<a href="/" class="intro__button">Go to the main page</a>
+			</div>
+			<div class="pkolawaWavesWrapper pkolawaWavesAnimation">
+				<div class="pkolawaWavesWrapperInner bgTop">
+					<div class="pkolawaWaves pkolawaWavesTop" style="background-image: url('/assets/img/pkolawaWaves-top.webp')"></div>
+				</div>
+				<div class="pkolawaWavesWrapperInner bgMiddle">
+					<div class="pkolawaWaves pkolawaWavesMiddle" style="background-image: url('/assets/img/pkolawaWaves-mid.webp')"></div>
+				</div>
+				<div class="pkolawaWavesWrapperInner bgBottom">
+					<div class="pkolawaWaves pkolawaWavesBottom" style="background-image: url('/assets/img/pkolawaWaves-bot.webp')"></div>
+				</div>
 			</div>
 		</section>
 	</main>
-	<footer>
-		<p id="footerCopyrightsParagraph">Copyrights © 2026 - <a href="https://pkolawa.pl">Piotr Kolawa</a></p>
+	<footer class="site-footer">
+		<div class="site-footer__body">
+			<div class="site-footer__brand">
+				<p class="site-footer__name">Piotr Kolawa</p>
+				<p class="site-footer__tagline">Engineering manager and developer building resilient digital products.</p>
+				<a href="#" class="site-footer__back-to-top" aria-label="Back to top">↑ Back to top</a>
+			</div>
+			<nav class="site-footer__nav" aria-label="Main page sections">
+				<p class="site-footer__nav-title">Explore</p>
+				<ul class="site-footer__nav-list">
+					<li><a href="/#how-i-help">How I help teams</a></li>
+					<li><a href="/#expertise">Core expertise</a></li>
+					<li><a href="/#my-projects">My projects</a></li>
+					<li><a href="/#connect">Connect with me</a></li>
+					<li><a href="/#open-source">Open-source highlights</a></li>
+				</ul>
+			</nav>
+			<div class="site-footer__social">
+				<p class="site-footer__nav-title">Find me on</p>
+				<ul class="site-footer__nav-list">
+					<li><a href="https://pkolawa.medium.com" target="_blank" rel="noopener noreferrer">Medium</a></li>
+					<li><a href="https://linkedin.com/in/pkolawa" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+					<li><a href="https://github.com/pkolawa" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+					<li><a href="https://stackoverflow.com/users/6103808/pkolawa" target="_blank" rel="noopener noreferrer">Stack Overflow</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="site-footer__bottom">
+			<p id="footerCopyrightsParagraph">© 2026 <a href="https://pkolawa.pl">Piotr Kolawa</a>. All rights reserved.</p>
+		</div>
 	</footer>
+	<div id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="false" aria-label="Cookie consent">
+		<p class="cookie-banner__text">
+			This site uses Google Analytics to understand how visitors interact with the content.
+			No personal data is shared with third parties.
+			<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+		</p>
+		<div class="cookie-banner__actions">
+			<button id="cookie-accept" class="cookie-banner__btn cookie-banner__btn--accept">Accept</button>
+			<button id="cookie-decline" class="cookie-banner__btn cookie-banner__btn--decline">Decline</button>
+		</div>
+	</div>
+	<script>
+		(function() {
+			document.querySelectorAll('.site-footer a[href="#"]').forEach(function(link) {
+				link.addEventListener('click', function(e) {
+					e.preventDefault();
+					window.scrollTo({ top: 0, behavior: 'smooth' });
+				});
+			});
+
+			(function() {
+				var banner = document.getElementById('cookie-banner');
+				var consent;
+				try { consent = localStorage.getItem('cookie_consent'); } catch(e) { consent = null; }
+
+				if (consent === null) {
+					banner.classList.add('cookie-banner--visible');
+				}
+
+				document.getElementById('cookie-accept').addEventListener('click', function() {
+					try { localStorage.setItem('cookie_consent', 'granted'); } catch(e) {}
+					gtag('consent', 'update', { 'analytics_storage': 'granted' });
+					banner.classList.remove('cookie-banner--visible');
+				});
+
+				document.getElementById('cookie-decline').addEventListener('click', function() {
+					banner.classList.remove('cookie-banner--visible');
+				});
+			})();
+		})();
+	</script>
 </body>
 </html>
