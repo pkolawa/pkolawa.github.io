@@ -8,6 +8,8 @@ $black: #252525;
 
 // Widest the page content may grow; backgrounds and waves stay full-width
 $content-max-width: 1440px;
+// Side padding that keeps full-width blocks' content in the same centred column
+$content-gutter: max(8vw, calc((100% - #{$content-max-width}) / 2));
 
 body{
 	font-family: 'Montserrat', Arial, sans-serif;
@@ -271,7 +273,7 @@ section{
 		flex-wrap: wrap;
 		justify-content: space-between;
 		gap: 3rem;
-		padding: 5rem 8vw 3rem;
+		padding: 5rem $content-gutter 3rem;
 		border-top: 3px solid var(--footer-bottom-bg);
 	}
 
@@ -347,7 +349,7 @@ section{
 	}
 
 	&__bottom {
-		padding: 1.5rem 8vw;
+		padding: 1.5rem $content-gutter;
 		background-color: var(--footer-bottom-bg);
 
 		p {
