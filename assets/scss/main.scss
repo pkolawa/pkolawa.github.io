@@ -9,6 +9,9 @@ $gray: #fafafa;
 $blue: #28abef;
 $black: #252525;
 
+// Widest the page content may grow; backgrounds and waves stay full-width
+$content-max-width: 1440px;
+
 body{
 	font-family: 'Montserrat', Arial, sans-serif;
 	font-size: 14px;
@@ -296,6 +299,9 @@ section{
 .section{
 	&__contentWrapper{
 		width: 100%;
+		max-width: $content-max-width;
+		margin-left: auto;
+		margin-right: auto;
 		min-height: 600px;
 	}
 
@@ -303,6 +309,9 @@ section{
 		font-weight: 700;
 		font-size: 3rem;
 		position: relative;
+		max-width: $content-max-width;
+		margin-left: auto;
+		margin-right: auto;
 		margin-bottom: 80px;
 
 		&:after{
