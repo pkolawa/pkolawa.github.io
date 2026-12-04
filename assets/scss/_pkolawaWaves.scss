@@ -28,7 +28,9 @@
     bottom: 0;
     top: 0;
     margin: auto;
-	
+    // Decorative layer: let clicks reach the content underneath (e.g. hero CTA)
+    pointer-events: none;
+
 	&.rotated {
 		transform: rotate(180deg);
 	}
