@@ -19,7 +19,7 @@ Live versions:
 | Fonts | Montserrat (Google Fonts) — `pkolawa_pl` only |
 | Analytics | Google Analytics 4 (`G-TMX7CPDN92`) |
 | Testing | Mocha + Cheerio (HTML structure assertions) |
-| SEO | Sitemap auto-updated after tests (`scripts/update-sitemap.js`) |
+| SEO | Sitemap dates updated with `npm run update-dates` (`scripts/update-sitemap.js`) |
 | CI | Travis CI (Node.js) |
 
 ## Project structure
@@ -38,7 +38,7 @@ Live versions:
 │   └── vid/                   # Video assets (gitignored)
 ├── seocontent/                # Additional SEO landing page
 ├── scripts/
-│   └── update-sitemap.js      # Updates sitemap.xml lastmod after tests
+│   └── update-sitemap.js      # Updates sitemap.xml lastmod (npm run update-dates)
 ├── tests/
 │   └── test.js                # Mocha tests verifying HTML structure
 ├── sitemap.xml                # XML sitemap (pkolawa_pl only)
@@ -111,7 +111,7 @@ The `pkolawa_pl` branch is the more advanced, production version of the site. Th
 | Feature | `master` | `pkolawa_pl` |
 |---------|----------|--------------|
 | `.gitignore` | minimal (5 entries) | comprehensive (design files, backups, videos, OS files) |
-| Travis CI Node.js | 6.10 | 20.5 |
+| Travis CI Node.js | 6.10 | 22 |
 | Build tool | Grunt (`gruntfile.js`) | npm scripts (sass, mocha) |
 | `_pkolawaWaves.scss` | not present | separate partial for wave styles |
 
@@ -121,7 +121,7 @@ The `pkolawa_pl` branch is the more advanced, production version of the site. Th
 # Build CSS from SCSS
 npm run build
 
-# Run HTML structure tests (also updates sitemap.xml)
+# Run HTML structure tests
 npm test
 ```
 

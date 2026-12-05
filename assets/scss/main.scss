@@ -227,14 +227,14 @@ section{
 .site-footer {
 	// Light theme (default)
 	--footer-bg:          #ffffff;
-	--footer-body-border: rgba(#{$black}, 0.1);
+	--footer-body-border: #{rgba($black, 0.1)};
 	--footer-color:       #{$black};
 	--footer-name-color:  #{$black};
 	--footer-bottom-bg:   #{$gray};
 
 	@media (prefers-color-scheme: dark) {
 		--footer-bg:          #{$black};
-		--footer-body-border: rgba(#{$gray}, 0.1);
+		--footer-body-border: #{rgba($gray, 0.1)};
 		--footer-color:       #{$gray};
 		--footer-name-color:  #ffffff;
 		--footer-bottom-bg:   rgba(0, 0, 0, 0.3);
@@ -351,13 +351,13 @@ section{
 	--cb-bg:      #{$black};
 	--cb-color:   #{$gray};
 	--cb-border:  #{$green};
-	--cb-decline: rgba(#{$gray}, 0.15);
+	--cb-decline: #{rgba($gray, 0.15)};
 
 	@media (prefers-color-scheme: light) {
 		--cb-bg:      #ffffff;
 		--cb-color:   #{$black};
 		--cb-border:  #{$green};
-		--cb-decline: rgba(#{$black}, 0.08);
+		--cb-decline: #{rgba($black, 0.08)};
 	}
 
 	position: fixed;

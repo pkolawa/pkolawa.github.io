@@ -92,8 +92,8 @@
 
 	&.rotated {
 		.pkolawaWavesBottom {
-			animation: move_wave_rotated 5s;
-			-webkit-animation: move_wave_rotated 5s;
+			animation: move_wave_rotated 5s linear infinite;
+			-webkit-animation: move_wave_rotated 5s linear infinite;
 			-webkit-animation-delay: 5s;
 			animation-delay: 5s;
 		}

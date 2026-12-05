@@ -46,3 +46,6 @@ assets/vid/*.mov
 
 # Optional: source maps (uncomment if you prefer not to expose them)
 # assets/css/*.map
+
+# Stray data exports
+paczkomaty.json
