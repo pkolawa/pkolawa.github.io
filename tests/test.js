@@ -1,11 +1,12 @@
 const fs = require('fs');
 const path = require('path');
 const { strict: assert } = require('assert');
-const cheerio = require('cheerio');
+const { JSDOM } = require('jsdom');
+const { jQueryFactory } = require('jquery/factory');
 
 const htmlPath = path.join(__dirname, '..', 'index.html');
 const html = fs.readFileSync(htmlPath, 'utf8');
-const $ = cheerio.load(html);
+const $ = jQueryFactory(new JSDOM(html).window);
 
 describe('Head metadata', function () {
   it('defines a non-empty title', function () {
