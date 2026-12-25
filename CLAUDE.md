@@ -8,7 +8,7 @@ Single-page personal portfolio for Piotr Kolawa, served as a static site from Gi
 
 - HTML5 — everything lives in one `index.html`
 - SCSS → CSS via `sass` (Dart Sass), output committed to the repo
-- Mocha + Cheerio for HTML structure tests
+- Mocha + jsdom (queried through jQuery) for HTML structure tests
 - Google Tag Manager (`GTM-WLPDWTNQ`) on `master`; `pkolawa_pl` uses GA4 gtag directly (`G-TMX7CPDN92`)
 - Travis CI (`.travis.yml`, Node 6.10 — effectively dead, see Gotchas). No GitHub Actions.
 - Dependabot opens npm bump PRs regularly; they get merged as-is

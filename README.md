@@ -18,7 +18,7 @@ Live versions:
 | Styles | SCSS → compiled CSS (`sass --style compressed`) |
 | Fonts | Montserrat (Google Fonts) — `pkolawa_pl` only |
 | Analytics | Google Analytics 4 (`G-TMX7CPDN92`) |
-| Testing | Mocha + Cheerio (HTML structure assertions) |
+| Testing | Mocha + jsdom + jQuery (HTML structure assertions) |
 | SEO | Sitemap auto-updated after tests (`scripts/update-sitemap.js`) |
 | CI | Travis CI (Node.js) |
 
